@@ -38,9 +38,24 @@ let marks= {
     menzi:90
 }
 for (y in marks){
-    //console.log(marks[y])
+   // console.log(marks[y])
 }
 
 while(i < 4){
-    console.log(i)
+    //console.log(i)
 }
+
+let condition = false;
+
+do {
+  console.log("do while is running")
+  condition=false;
+}
+while(condition);
+
+let j=0;
+
+do {
+  console.log("this is another do while is running");
+  j++;
+} while (j <6);
